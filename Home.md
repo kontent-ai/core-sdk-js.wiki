@@ -38,6 +38,20 @@ The key areas of focus for this modernization initiative include:
 10. **Output Format Standardization**  
     Consolidate the distribution format by selecting a single modern module target (e.g., `ES2024` or `ESNext`, to be finalized). Avoid publishing multiple module formats (such as CommonJS and ESM) to simplify build configuration, reduce maintenance overhead, and align with modern ecosystem expectations.
 
+---
+
+## Delivery & Management SDK Enhancements
+
+As part of the modernization effort, SDK-specific functionality will be reviewed to ensure alignment with current best practices and developer expectations.
+
+- **Delivery SDK**:  
+  Evaluate and improve key areas such as the query builder API, including parameter and filter handling. Consider enhancements like providing IntelliSense support for elements and system fields to improve the developer experience and reduce potential errors.
+
+- **Management SDK**:  
+  Introduce support for **strongly typed models**, along with improved **type safety** and the use of **type guards**. These enhancements will make the SDK more reliable, predictable, and easier to work with in strongly typed environments like TypeScript.
+
+Additional improvements and edge cases may be identified during the review process, but these areas represent a solid foundation for targeted enhancements.
+
 
 ---
 
