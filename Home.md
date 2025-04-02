@@ -35,6 +35,10 @@ The key areas of focus for this modernization initiative include:
 9. **Model Simplification**  
    Remove the distinction between `contract` and `model` structures. This separation, originally introduced to convert `snake_case` API responses into `camelCase`, has added unnecessary complexity and maintenance overhead with minimal benefit.
 
+10. **Output Format Standardization**  
+    Consolidate the distribution format by selecting a single modern module target (e.g., `ES2024` or `ESNext`, to be finalized). Avoid publishing multiple module formats (such as CommonJS and ESM) to simplify build configuration, reduce maintenance overhead, and align with modern ecosystem expectations.
+
+
 ---
 
 This modernization effort will position the project for future growth and align it with current best practices in the TypeScript and JavaScript ecosystem.
