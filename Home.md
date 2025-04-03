@@ -41,6 +41,10 @@ The key areas of focus for this modernization initiative include:
 11. **Embrace Immutability**  
     Promote the use of immutable data structures and apply `readonly` modifiers where applicable. This practice enhances code reliability, reduces unintended side effects, and makes the codebase easier to reason about and maintain.
 
+12. **Replace Axios with Native Fetch API**  
+    Remove the `axios` dependency in favor of the native `fetch` API. This reduces external dependencies, aligns with modern JavaScript standards, and provides a lighter, more maintainable HTTP client implementation.
+
+
 
 ---
 
