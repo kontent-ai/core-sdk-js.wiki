@@ -39,7 +39,7 @@ The key areas of focus for this modernization initiative include:
     Consolidate the distribution format by selecting a single modern module target (e.g., `ES2024` or `ESNext`, to be finalized). Avoid publishing multiple module formats (such as CommonJS and ESM) to simplify build configuration, reduce maintenance overhead, and align with modern ecosystem expectations.
 
 11. **Embrace Immutability**  
-    Promote the use of immutable data structures and apply `readonly` modifiers where applicable. This practice enhances code reliability, reduces unintended side effects, and makes the codebase easier to reason about and maintain.
+    Promote the use of immutable data structures and apply `readonly` modifiers where applicable. This practice enhances code reliability, reduces unintended side effects, and makes the codebase easier to reason about and maintain. Adopt `ts-pattern` where applicable.
 
 12. **Replace Axios with Native Fetch API**  
     Remove the `axios` dependency in favor of the native `fetch` API. This reduces external dependencies, aligns with modern JavaScript standards, and provides a lighter, more maintainable HTTP client implementation.
