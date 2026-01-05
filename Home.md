@@ -1,4 +1,4 @@
-# Modernization 2025
+# Modernization 2025 & 2026
 
 This repository is currently outdated both functionally and technically. To ensure long-term maintainability, scalability, and alignment with modern development standards, a comprehensive review and modernization effort is required.
 
